@@ -1,0 +1,11 @@
+
+101 Rahul B 2 40
+102 Arun L 1 70
+101 Rahul L 1 80
+103 Priya B 2 40
+102 Arun D 1 60
+101 Rahul D 1 50
+104 Kiran L 2 70
+103 Priya D 1 60
+104 Kiran B 1 40
+102 Arun B 1 40
